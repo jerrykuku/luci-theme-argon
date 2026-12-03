@@ -779,6 +779,9 @@ span.spinning {
   gap: var(--section-gap);
   container-type: inline-size;
 }
+form > .cbi-map + .cbi-page-actions {
+  margin-block-start: var(--section-gap);
+}
 .cbi-map-descr {
   font-size: small;
   line-height: 1.5;
