@@ -1,5 +1,12 @@
 # Update log for master branch
 
+## v3.2.1 [ 2026.12.08 ]
+
+- Stabilize the sidebar layout during page load and restore the default highlight colors for sidebar text and icons ([#746](https://github.com/jerrykuku/luci-theme-argon/issues/746)).
+- Restore white text on default primary buttons and improve text contrast ([#747](https://github.com/jerrykuku/luci-theme-argon/issues/747)).
+- Restore spacing between legacy forms and their Save & Apply, Save, and Reset buttons ([#749](https://github.com/jerrykuku/luci-theme-argon/issues/749)).
+- Remove the page-wide focus outline that appeared after clicking the dashboard and pressing a key, and restore spacing on the ShadowsocksR status page ([#750](https://github.com/jerrykuku/luci-theme-argon/issues/750)).
+
 ## v3.2.0 [ 2026.11.24 ]
 
 ### 更新内容
