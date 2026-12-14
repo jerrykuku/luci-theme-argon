@@ -1,143 +1,143 @@
 {
   "schema": 1,
   "repository": "jerrykuku/luci-theme-argon",
-  "tag": "v3.2.1",
-  "published_at": "2026-12-08T11:36:48Z",
-  "notes": "## 更新内容\n\n- 改善后台加载时的侧栏布局，恢复默认主题色下侧栏高亮项的文字和图标颜色（[#746](https://github.com/jerrykuku/luci-theme-argon/issues/746)）。\n- 恢复默认主按钮的白色文字，并提高文字对比度（[#747](https://github.com/jerrykuku/luci-theme-argon/issues/747)）。\n- 恢复旧版表单内容与「保存并应用」「保存」「重置」按钮之间的间距（[#749](https://github.com/jerrykuku/luci-theme-argon/issues/749)）。\n- 修复点击仪表盘后按键时出现的整页焦点边框，补齐 ShadowsocksR 状态页的行距和留白（[#750](https://github.com/jerrykuku/luci-theme-argon/issues/750)）。\n\n## What changed\n\n- Stabilize the sidebar layout during page load and restore the default highlight colors for sidebar text and icons ([#746](https://github.com/jerrykuku/luci-theme-argon/issues/746)).\n- Restore white text on default primary buttons and improve text contrast ([#747](https://github.com/jerrykuku/luci-theme-argon/issues/747)).\n- Restore spacing between legacy forms and their Save & Apply, Save, and Reset buttons ([#749](https://github.com/jerrykuku/luci-theme-argon/issues/749)).\n- Remove the page-wide focus outline that appeared after clicking the dashboard and pressing a key, and restore spacing on the ShadowsocksR status page ([#750](https://github.com/jerrykuku/luci-theme-argon/issues/750)).\n\n从 v3.1.0 及以上版本，可在 **系统 → Argon 主题设置 → 主题更新** 中检查并安装本版。\n\nFrom v3.1.0 or later, open **System → Argon Config → Theme updates** to check for and install this release.\n\n[中文安装说明](https://github.com/jerrykuku/luci-theme-argon/blob/v3.2.1/README_ZH.md#安装) · [English installation guide](https://github.com/jerrykuku/luci-theme-argon/blob/v3.2.1/README.md#install)\n\n\n**Full Changelog**: https://github.com/jerrykuku/luci-theme-argon/compare/v3.2.0...v3.2.1",
-  "ipk": "luci-theme-argon_3.2.1_all.ipk",
-  "ipk_sha256": "68b5ab0ae850a4ed59275a5346490094d5b0cf4f459cc841ac109721441b43d6",
-  "ipk_size": 302443,
-  "apk": "luci-theme-argon-3.2.1-r1.apk",
-  "apk_sha256": "7e3752958ebf40cbde24ebfc7a32a8fcee8c78fb32c34b7f1e68d6cfaab7e32c",
-  "apk_size": 306239,
+  "tag": "v3.2.2",
+  "published_at": "2026-12-14T07:28:36Z",
+  "notes": "## 更新内容\n\n- 恢复手机端页眉和侧栏选中项的白色文字与图标。使用较浅的主题色时，自动加深背景以保持文字清晰（[#751](https://github.com/jerrykuku/luci-theme-argon/issues/751)）。\n- 修复手机端状态总览中 NSS 负载和温度读数被截断的问题。空间不足时，最小值、平均值和最大值分行显示，每个标签与对应数值保持在一起（[#752](https://github.com/jerrykuku/luci-theme-argon/issues/752)）。\n- 修复浅色模式下 OpenClash 主按钮和选中标签页显示黑字的问题，统一使用白色文字（[#753](https://github.com/jerrykuku/luci-theme-argon/issues/753)）。\n\n## What changed\n\n- Restore white text and icons in the mobile header and on selected sidebar items. Light accent backgrounds now darken automatically to keep text readable ([#751](https://github.com/jerrykuku/luci-theme-argon/issues/751)).\n- Prevent NSS load and temperature readings from being clipped on narrow screens. The status overview now puts minimum, average and maximum readings on separate lines when space is limited, keeping each label with its value ([#752](https://github.com/jerrykuku/luci-theme-argon/issues/752)).\n- Restore white text on OpenClash primary buttons and selected tabs in light mode ([#753](https://github.com/jerrykuku/luci-theme-argon/issues/753)).\n\n使用 v3.1.0 或更高版本的用户可在 **系统 → Argon 主题设置 → 主题更新** 中检查并安装本版。\n\nFrom v3.1.0 or later, open **System → Argon Config → Theme updates** to check for and install this release.\n\n[中文安装说明](https://github.com/jerrykuku/luci-theme-argon/blob/v3.2.2/README_ZH.md#安装) · [English installation guide](https://github.com/jerrykuku/luci-theme-argon/blob/v3.2.2/README.md#install)\n\n\n**Full Changelog**: https://github.com/jerrykuku/luci-theme-argon/compare/v3.2.1...v3.2.2",
+  "ipk": "luci-theme-argon_3.2.2_all.ipk",
+  "ipk_sha256": "cf634224a11c24d712242479552b8cdf88ce01e993e54536020a45f0161f66a8",
+  "ipk_size": 302306,
+  "apk": "luci-theme-argon-3.2.2-r1.apk",
+  "apk_sha256": "acd55dc750842c408e707972c5bf5d7680122898f1a03028eecd95f169478dbc",
+  "apk_size": 306046,
   "translations": {
     "ar": {
-      "ipk": "luci-i18n-argon-config-ar_v3.2.1_all.ipk",
-      "ipk_sha256": "aa7601986e00ee0dc91838a063f466ef6d746d2607872ce858a2aa3a62b5c33a",
-      "ipk_size": 4844,
-      "apk": "luci-i18n-argon-config-ar-3.2.1-r1.apk",
-      "apk_sha256": "0bec08bda24a21f98f233ecbad0a9e5750ea5ed7b15d941119da6ef894fa5ea7",
+      "ipk": "luci-i18n-argon-config-ar_v3.2.2_all.ipk",
+      "ipk_sha256": "2a54fde600f8093d67bf4b788eb9de204a79780f7bacae107655d3de90304c6a",
+      "ipk_size": 4841,
+      "apk": "luci-i18n-argon-config-ar-3.2.2-r1.apk",
+      "apk_sha256": "a6252ead4174a4dd7b76e1a4d950027c3eb6df148f217f1c9cedbecfc475c48f",
       "apk_size": 4594
     },
     "de": {
-      "ipk": "luci-i18n-argon-config-de_v3.2.1_all.ipk",
-      "ipk_sha256": "8222231d481c2df5a9eef018017d55087ed383ac3766ac37fd4c6e70ea0ea08f",
-      "ipk_size": 4767,
-      "apk": "luci-i18n-argon-config-de-3.2.1-r1.apk",
-      "apk_sha256": "776d3478642386d19f3b1e55c70c08534f1fb86e0bd7ee321fcbbc8e8215c7b7",
-      "apk_size": 4520
+      "ipk": "luci-i18n-argon-config-de_v3.2.2_all.ipk",
+      "ipk_sha256": "61a09326e6f09d4be2456d57997b1a62216ca42d380997a27efdd573d591e0e7",
+      "ipk_size": 4762,
+      "apk": "luci-i18n-argon-config-de-3.2.2-r1.apk",
+      "apk_sha256": "e1a50dcf322051274187010ab54642a5c8239e8b40f4f5ab9a143039e5b2e686",
+      "apk_size": 4519
     },
     "es": {
-      "ipk": "luci-i18n-argon-config-es_v3.2.1_all.ipk",
-      "ipk_sha256": "7b7e3027a8381d6a84edd18b46e939bf112a7d58f2b96458737b00d154822d8c",
-      "ipk_size": 4661,
-      "apk": "luci-i18n-argon-config-es-3.2.1-r1.apk",
-      "apk_sha256": "90ec2d937699d55da932f85bdc3255ec75ca9868d383697c336da2d9982d9a80",
-      "apk_size": 4405
+      "ipk": "luci-i18n-argon-config-es_v3.2.2_all.ipk",
+      "ipk_sha256": "267ae93cb0e97ab04bc71de913adee8bba708053398a998c865b3979e1427c32",
+      "ipk_size": 4660,
+      "apk": "luci-i18n-argon-config-es-3.2.2-r1.apk",
+      "apk_sha256": "62a2fbb78d95e97c6d0f61101516bc5ef37fcd17b8a83e19cd995321039c5d8d",
+      "apk_size": 4403
     },
     "fr": {
-      "ipk": "luci-i18n-argon-config-fr_v3.2.1_all.ipk",
-      "ipk_sha256": "ee6351027d2c5d4dc02a2f6e16fddb731eb72d9e453ddbf7ffafb31728342242",
+      "ipk": "luci-i18n-argon-config-fr_v3.2.2_all.ipk",
+      "ipk_sha256": "2bfd38fb9a3b1167faadddf2a160cea0836928ee7e8bc7009c9e4ff944637671",
       "ipk_size": 4699,
-      "apk": "luci-i18n-argon-config-fr-3.2.1-r1.apk",
-      "apk_sha256": "b1d199378fae6619f3e7bf55a2a9398ac1f0ed3f1eba6bdbca61cea38fb5f685",
+      "apk": "luci-i18n-argon-config-fr-3.2.2-r1.apk",
+      "apk_sha256": "d9e3f5ee3fcd3361b651ae86b7aea67031646dee52e4c94383c379e077bcacbd",
       "apk_size": 4448
     },
     "it": {
-      "ipk": "luci-i18n-argon-config-it_v3.2.1_all.ipk",
-      "ipk_sha256": "8bbb26620362c35e293cc6ede3f2d47399b8fa11ec8beaa0eeff94b0b2bf7dc9",
-      "ipk_size": 4575,
-      "apk": "luci-i18n-argon-config-it-3.2.1-r1.apk",
-      "apk_sha256": "343414c98ab072d903bade4053b51709220a13d6105fc8a34feeeb35718fa772",
-      "apk_size": 4330
+      "ipk": "luci-i18n-argon-config-it_v3.2.2_all.ipk",
+      "ipk_sha256": "ad0d6595c28db66effd4f185947707bd706c3de3433a66064953c1903d2976ce",
+      "ipk_size": 4574,
+      "apk": "luci-i18n-argon-config-it-3.2.2-r1.apk",
+      "apk_sha256": "1425689472e5b3aed6ffbf8c9fdb6acceb73304305062e2dfac8fc5fa228f268",
+      "apk_size": 4329
     },
     "ja": {
-      "ipk": "luci-i18n-argon-config-ja_v3.2.1_all.ipk",
-      "ipk_sha256": "585580d7edb0049a1eca5b79828b861976f05a29a67c406bc3be73674f1d24b9",
-      "ipk_size": 4775,
-      "apk": "luci-i18n-argon-config-ja-3.2.1-r1.apk",
-      "apk_sha256": "77bb706afed4562259fe4c351699b4132fdf0f46332aeb6dfa0664bfd0318e81",
+      "ipk": "luci-i18n-argon-config-ja_v3.2.2_all.ipk",
+      "ipk_sha256": "a9e77d78b17d8f0de6c5d940e3a6f1010827732b49d58e694adbfe3590d9852e",
+      "ipk_size": 4780,
+      "apk": "luci-i18n-argon-config-ja-3.2.2-r1.apk",
+      "apk_sha256": "34942a661fdff97696a7b8b4f5fc6a75285b3ed8b0348f6d3b36e47c0f9cfabe",
       "apk_size": 4542
     },
     "ko": {
-      "ipk": "luci-i18n-argon-config-ko_v3.2.1_all.ipk",
-      "ipk_sha256": "8bba55b2adbda9b119a8abe0a72ba8cb5ccc4d624cba05cb62bb345934be188b",
-      "ipk_size": 4651,
-      "apk": "luci-i18n-argon-config-ko-3.2.1-r1.apk",
-      "apk_sha256": "aa343e68117d168203d1cd71121974e4ad4b09141e298dfbd2d09f02219d3a86",
+      "ipk": "luci-i18n-argon-config-ko_v3.2.2_all.ipk",
+      "ipk_sha256": "504d8c5d63e6d080a9bf6206920c83dba674eea9d71dc170db931e41f1119a93",
+      "ipk_size": 4653,
+      "apk": "luci-i18n-argon-config-ko-3.2.2-r1.apk",
+      "apk_sha256": "2f1ce103d26a3a81cd3b1f3f496dcc6a49805b9d0db270b3f9dbe0c0ad70484d",
       "apk_size": 4406
     },
     "nl": {
-      "ipk": "luci-i18n-argon-config-nl_v3.2.1_all.ipk",
-      "ipk_sha256": "c979706e091145b1b21c89bfa75395981d089be4240d61ab45e7ed568fdb1af5",
-      "ipk_size": 4613,
-      "apk": "luci-i18n-argon-config-nl-3.2.1-r1.apk",
-      "apk_sha256": "95e49f102f3c65946d25bc12d40cb843a58cedd104d71ca849c1d6baa56d31de",
-      "apk_size": 4365
+      "ipk": "luci-i18n-argon-config-nl_v3.2.2_all.ipk",
+      "ipk_sha256": "9602299bdd3e8a6b506538fd177628052d6c571bae80c085222d3b94d443e913",
+      "ipk_size": 4611,
+      "apk": "luci-i18n-argon-config-nl-3.2.2-r1.apk",
+      "apk_sha256": "4dc4e8bc101c9e2992a67099a4cee3c0f71daa084a32d418724c002c49df1616",
+      "apk_size": 4363
     },
     "pl": {
-      "ipk": "luci-i18n-argon-config-pl_v3.2.1_all.ipk",
-      "ipk_sha256": "10a86e46f12704f277bd8c94c6323ecf47efdf782ea09ffeff984b6374122ccc",
-      "ipk_size": 4824,
-      "apk": "luci-i18n-argon-config-pl-3.2.1-r1.apk",
-      "apk_sha256": "f2541a8ed72e550bbf6dbe50a2607f7ca1d77f9f363e77cf18db63f314e2ca8b",
+      "ipk": "luci-i18n-argon-config-pl_v3.2.2_all.ipk",
+      "ipk_sha256": "66851f90a0cfc63ad0e815ae8c845f3c557b4ba8d92099d51384cc7b2a7e4cb1",
+      "ipk_size": 4826,
+      "apk": "luci-i18n-argon-config-pl-3.2.2-r1.apk",
+      "apk_sha256": "b264cb9fee7efa7b75cddd64ab0b1a83f71689d6ddf08bfd5a01b6f7bc4e7cf8",
       "apk_size": 4567
     },
     "pt-br": {
-      "ipk": "luci-i18n-argon-config-pt-br_v3.2.1_all.ipk",
-      "ipk_sha256": "b368d4528dd85dd56349a3ddaa4beab64c9fbc8f88c18f1044dcf60eaaeac4f1",
-      "ipk_size": 4675,
-      "apk": "luci-i18n-argon-config-pt-br-3.2.1-r1.apk",
-      "apk_sha256": "9578f7418765eaf2c2cf4aca9814ad44d5fbbb02552a6aa36157a967fd926977",
-      "apk_size": 4398
+      "ipk": "luci-i18n-argon-config-pt-br_v3.2.2_all.ipk",
+      "ipk_sha256": "cc088815a0801694fd16eb0d0ef4a7b39e5e44e9db39a7da6b4dd6d7c4170348",
+      "ipk_size": 4669,
+      "apk": "luci-i18n-argon-config-pt-br-3.2.2-r1.apk",
+      "apk_sha256": "80e792f6203a9acfa2d011c74cc69a9a265bb429eb6510a515530aba7b18358e",
+      "apk_size": 4399
     },
     "ru": {
-      "ipk": "luci-i18n-argon-config-ru_v3.2.1_all.ipk",
-      "ipk_sha256": "ef1ab8a110103323431132e4efc0995bb384e8061859b06679404ac30817ecb5",
-      "ipk_size": 5140,
-      "apk": "luci-i18n-argon-config-ru-3.2.1-r1.apk",
-      "apk_sha256": "8e5afaf84d093417480fea6539d23973474be4890578492b9d3b5a2f577bc9a2",
-      "apk_size": 4911
+      "ipk": "luci-i18n-argon-config-ru_v3.2.2_all.ipk",
+      "ipk_sha256": "7fe7113e716af82a9535801d3120eb3d8d0d3afca95e55408cca365ed5162e8f",
+      "ipk_size": 5141,
+      "apk": "luci-i18n-argon-config-ru-3.2.2-r1.apk",
+      "apk_sha256": "6b124b5b29d7dff23b7520724cd72b6ac941fbde81f6cc800a4ced199dbf0708",
+      "apk_size": 4910
     },
     "tr": {
-      "ipk": "luci-i18n-argon-config-tr_v3.2.1_all.ipk",
-      "ipk_sha256": "f099e701910aa6218c6dc827054069003a6b01b7bd96e5876412746ca6a99364",
-      "ipk_size": 4586,
-      "apk": "luci-i18n-argon-config-tr-3.2.1-r1.apk",
-      "apk_sha256": "a36fa8aa139d26b27f51e8b105eb6fc15d14dac0ca6160d725fec10beb1788be",
-      "apk_size": 4340
+      "ipk": "luci-i18n-argon-config-tr_v3.2.2_all.ipk",
+      "ipk_sha256": "4517ede4a4fd4862dc93bafe5ca63fd322211e7b571ff9f3510048d38ee27b62",
+      "ipk_size": 4585,
+      "apk": "luci-i18n-argon-config-tr-3.2.2-r1.apk",
+      "apk_sha256": "1991e6f016fac5c3bed3e7ae88529a152cf58903ee22a3586278ced4d2b56766",
+      "apk_size": 4342
     },
     "uk": {
-      "ipk": "luci-i18n-argon-config-uk_v3.2.1_all.ipk",
-      "ipk_sha256": "caaf8fe2061bee7e5352818bf2cadfa1734117a0323d0cd20b95aa845221a9eb",
-      "ipk_size": 5175,
-      "apk": "luci-i18n-argon-config-uk-3.2.1-r1.apk",
-      "apk_sha256": "1695ec8546badbd81ba6faf120864a874d84fac6fadb36d65bbd949cbd4a3dd4",
-      "apk_size": 4918
+      "ipk": "luci-i18n-argon-config-uk_v3.2.2_all.ipk",
+      "ipk_sha256": "f8fd972af07aa217af53521d9867aaf912f0005bd6f0905de2e6e8d344bcf71c",
+      "ipk_size": 5177,
+      "apk": "luci-i18n-argon-config-uk-3.2.2-r1.apk",
+      "apk_sha256": "b6d8840ae04830e44b47b80ec94b61d0af725e6b4d41720e23d32ea8947a8075",
+      "apk_size": 4917
     },
     "vi": {
-      "ipk": "luci-i18n-argon-config-vi_v3.2.1_all.ipk",
-      "ipk_sha256": "1abfc4f0780ed457e21584eeb0bf1ef06731cff7a00e9a87c7e3196f81f2dfca",
-      "ipk_size": 4600,
-      "apk": "luci-i18n-argon-config-vi-3.2.1-r1.apk",
-      "apk_sha256": "63a889df6665d29dd3fb43f05de58d912a46e9a5c2f13180e212d2c6ad665e33",
+      "ipk": "luci-i18n-argon-config-vi_v3.2.2_all.ipk",
+      "ipk_sha256": "b127a9f2d4ae6529bc46076ecc6fbeb11761fcdfce6b03b4dfdae7668ea4d223",
+      "ipk_size": 4599,
+      "apk": "luci-i18n-argon-config-vi-3.2.2-r1.apk",
+      "apk_sha256": "6e3083d6325e2d59186f84d08a5144c479b5ffaaf2493393e4330046b9d3a428",
       "apk_size": 4334
     },
     "zh-cn": {
-      "ipk": "luci-i18n-argon-config-zh-cn_v3.2.1_all.ipk",
-      "ipk_sha256": "044cab916dc31f320d5e01f4f2b12ac5e280b904db154156d7a34bd2f05f25e0",
+      "ipk": "luci-i18n-argon-config-zh-cn_v3.2.2_all.ipk",
+      "ipk_sha256": "db8d62c235d28bdeb17ee1787cd8f61de26ef6dfb7e04a8788508401f63dfeb7",
       "ipk_size": 4417,
-      "apk": "luci-i18n-argon-config-zh-cn-3.2.1-r1.apk",
-      "apk_sha256": "d2849c403db28fe75add4aa57f22cea14a54d42cd05b2e7755db9847aea85517",
-      "apk_size": 4157
+      "apk": "luci-i18n-argon-config-zh-cn-3.2.2-r1.apk",
+      "apk_sha256": "e03a1581dfd4e8f8a73db4f7eb1c5a322e38fef356efadbb043409b49b638053",
+      "apk_size": 4158
     },
     "zh-tw": {
-      "ipk": "luci-i18n-argon-config-zh-tw_v3.2.1_all.ipk",
-      "ipk_sha256": "da0f4d829cb36ad4c922792722861c79e9e27e8ade8abd1abefcba099cecb366",
+      "ipk": "luci-i18n-argon-config-zh-tw_v3.2.2_all.ipk",
+      "ipk_sha256": "3ba507591c72db94217ad486f76fd0183d7e0912ad787118b69d9f34188b4f6b",
       "ipk_size": 4467,
-      "apk": "luci-i18n-argon-config-zh-tw-3.2.1-r1.apk",
-      "apk_sha256": "dda7d6482baed33a690e3dc3b444543c77489868eb776391858ed8d6780f3ae5",
-      "apk_size": 4205
+      "apk": "luci-i18n-argon-config-zh-tw-3.2.2-r1.apk",
+      "apk_sha256": "ae2bf4afacac765662ba9c324746286b89b146433a7f943388eeffe9a97e9657",
+      "apk_size": 4209
     }
   }
 }
