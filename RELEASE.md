@@ -1,5 +1,11 @@
 # Update log for master branch
 
+## v3.2.2 [ 2026.12.14 ]
+
+- Restore white text and icons in the mobile header and on selected sidebar items. Light accent backgrounds now darken automatically to keep text readable ([#751](https://github.com/jerrykuku/luci-theme-argon/issues/751)).
+- Prevent NSS load and temperature readings from being clipped on narrow screens. The status overview now puts minimum, average and maximum readings on separate lines when space is limited, keeping each label with its value ([#752](https://github.com/jerrykuku/luci-theme-argon/issues/752)).
+- Restore white text on OpenClash primary buttons and selected tabs in light mode ([#753](https://github.com/jerrykuku/luci-theme-argon/issues/753)).
+
 ## v3.2.1 [ 2026.12.08 ]
 
 ### 更新内容
