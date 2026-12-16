@@ -5415,6 +5415,9 @@ pre.command-output {
     text-align: end !important;
   }
 }
+[data-page="admin-status-realtime-connections"] .main-right {
+  overflow-anchor: none;
+}
 [data-page="admin-status-realtime-connections"] #settings-row {
   flex-wrap: wrap;
   align-items: center;
