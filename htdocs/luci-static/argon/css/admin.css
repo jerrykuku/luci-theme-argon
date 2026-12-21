@@ -2853,10 +2853,12 @@ code {
   padding: 0.2rem 0.5rem;
   border-radius: var(--radius-small);
 }
+.zonebadge[style*="--zone-color-rgb"],
 .ifacebox-head[style*="--zone-color-rgb"] {
   color: var(--zone-custom-label-color);
 }
-.ifacebox-head[style*="--zone-color-rgb"] > strong {
+.zonebadge[style*="--zone-color-rgb"] strong,
+.ifacebox-head[style*="--zone-color-rgb"] strong {
   color: inherit;
 }
 .zonebadge[style*="--zone-color-rgb"][style*="144, 240, 144"],
@@ -2879,14 +2881,6 @@ code {
 .ifacebox-head[style*="--zone-color-rgb"][style*="238, 238, 238"] {
   background-color: rgb(var(--zone-color-rgb)) !important;
   color: var(--zone-label-color);
-}
-.zonebadge[style*="--zone-color-rgb"][style*="144, 240, 144"] strong,
-.ifacebox-head[style*="--zone-color-rgb"][style*="144, 240, 144"] strong,
-.zonebadge[style*="--zone-color-rgb"][style*="240, 144, 144"] strong,
-.ifacebox-head[style*="--zone-color-rgb"][style*="240, 144, 144"] strong,
-.zonebadge[style*="--zone-color-rgb"][style*="238, 238, 238"] strong,
-.ifacebox-head[style*="--zone-color-rgb"][style*="238, 238, 238"] strong {
-  color: inherit;
 }
 .zonebadge .ifacebadge {
   margin: 0.1rem 0.2rem;
