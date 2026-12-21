@@ -169,12 +169,17 @@ test('standalone stylesheet imports follow the contents of each compiled sheet',
 	assert.deepEqual(fs.readFileSync(path.join(css, 'cascade.css'), 'utf8').trim().split('\n'), imports);
 });
 
-test('LuCI module URLs are versioned for both LuCI and Argon independently', () => {
+test('LuCI modules track package updates and Argon builds independently', () => {
 	const renderer = createRenderer(templates);
 	try {
-		for (const scriptVersion of ['f1a2b3c4', '99887766']) {
-			const { html } = renderer.render('application', { scriptVersion });
-			assert.ok(html.includes('/luci.js?v=test-build-argon-' + scriptVersion + '"'));
+		for (const pkgs_update_time of [undefined, 0, 1700000000, 1700000001]) {
+			const version = pkgs_update_time ? 'test-build-' + pkgs_update_time : 'test-build';
+			for (const scriptVersion of ['f1a2b3c4', '99887766']) {
+				const { html } = renderer.render('application', { pkgs_update_time, scriptVersion });
+				assert.ok(html.includes('/luci.js?v=' + version + '-argon-' + scriptVersion + '"'));
+				assert.ok(html.includes('/cbi.js?v=' + version + '"'));
+				assert.ok(html.includes('/translations/en?v=' + version + '"'));
+			}
 		}
 	} finally { renderer.close(); }
 });
