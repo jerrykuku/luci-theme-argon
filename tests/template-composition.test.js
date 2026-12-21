@@ -23,7 +23,6 @@ test('application and login compose the same head with their own resource bounda
 			assert.match(html, /data-argon-mode="dark"/);
 			assert.match(html, /name="theme-color" content="#abcdef"/);
 			assert.match(html, /--light-primary: #123456/);
-			assert.match(html, /--light-accent-fill: #123456/);
 			assert.match(html, /--blur-radius-light:0px/);
 			assert.match(html, /--blur-opacity-light:0.7/);
 			assert.match(html, /\/css\/base\.css/);
@@ -75,7 +74,7 @@ test('signed-in pages reserve sidebar space before the navigation script loads',
 	} finally { renderer.close(); }
 });
 
-test('application and login pair white accents with readable fills across default and custom palettes', () => {
+test('application and login use the selected primary color with white text', () => {
 	const renderer = createRenderer(templates);
 	try {
 		const css = fs.readFileSync(path.join(__dirname, '../htdocs/luci-static/argon/css/base.css'), 'utf8');
@@ -85,19 +84,28 @@ test('application and login pair white accents with readable fills across defaul
 		assert.match(css, /--menu-highlight-text: var\(--text-on-accent\);/);
 		assert.match(css, /--primary-button-text: var\(--text-on-accent\);/);
 		assert.match(css, /--primary-button-bg: var\(--accent-fill\);/);
-		const defaultFill = css.match(/--light-accent-fill: (#[0-9a-f]{6});/)[1];
+		assert.match(css, /--accent-fill: var\(--primary\);/);
 		for (const entry of ['application', 'sysauth']) {
-			for (const [primary, color, fill] of [
-				[undefined, '#5e72e4', defaultFill], ['#5E72E4', '#5E72E4', defaultFill],
-				['invalid', '#5e72e4', defaultFill], ['#fff', '#fff', '#757575'],
-				['#123456', '#123456', '#123456']
+			for (const [primary, color] of [
+				[undefined, '#5e72e4'], ['#5E72E4', '#5E72E4'], ['invalid', '#5e72e4'],
+				['#fff', '#fff'], ['#123456', '#123456']
 			]) {
 				const { html } = renderer.render(entry, { settings: { primary } });
 				assert.ok(html.includes('--light-primary: ' + color + ';'));
-				assert.ok(html.includes('--light-accent-fill: ' + fill + ';'));
+				assert.doesNotMatch(html, /--(?:light|dark)-accent-fill:/);
 			}
 		}
 	} finally { renderer.close(); }
+});
+
+test('OpenClash primary buttons and selected tabs keep white text on the theme color', () => {
+	const css = fs.readFileSync(path.join(__dirname, '../htdocs/luci-static/argon/css/admin.css'), 'utf8');
+	const buttons = css.match(/admin-services-openclash"\] \.cbi-button\.cbi-button-apply,[^{}]*\{([^}]*)\}/)[1];
+	assert.match(buttons, /color: var\(--primary-button-text\) !important;/);
+	assert.match(buttons, /background: var\(--primary-button-bg\) !important;/);
+	const tabs = css.match(/admin-services-openclash"\] \.oc #tab-header [^{}]*li\.oc-tab \{([^}]*)\}/)[1];
+	assert.match(tabs, /color: var\(--text-on-accent\) !important;/);
+	assert.match(tabs, /background: var\(--accent-fill\) !important;/);
 });
 
 test('light login hostnames use regular text in the theme color and dark mode keeps the brand face', () => {
@@ -279,7 +287,6 @@ test('automatic palette and shared glass are emitted on application and anonymou
 			const custom = renderer.render(entry, { settings: { dark_primary_mode: 'custom', dark_primary: '#ffffff',
 				dark_glass_mode: 'custom', blur: '0', blur_dark: '20', transparency: '0.3', transparency_dark: '0.9' } }).html;
 			assert.match(custom, /--dark-primary: #ffffff/);
-			assert.match(custom, /--dark-accent-fill: #757575/);
 			assert.match(custom, /--blur-radius-dark:20px/);
 			assert.match(custom, /--blur-opacity-dark:0.9/);
 		}

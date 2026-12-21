@@ -20,7 +20,7 @@
 {%
 	import { access, lsdir, lstat, readfile, stat } from 'fs';
 	import { cursor } from 'uci';
-	import { accent_fill, dark_palette, appearance_modes } from 'luci.argon-palette';
+	import { dark_palette, appearance_modes } from 'luci.argon-palette';
 
 	let cfg = cursor();
 	http.prepare_content('text/html; charset=UTF-8');
@@ -98,9 +98,7 @@
 	<style title="text/css">
 		:root {
 			--light-primary: {{ primary }};
-			--light-accent-fill: {{ accent_fill(primary) }};
 			--dark-primary: {{ dark_primary }};
-			--dark-accent-fill: {{ palette.accent_fill }};
 			--dark-link-color: {{ palette.link }};
 			--dark-focus-ring: {{ palette.focus }};
 			--dark-control-focus: {{ palette.control_focus }};

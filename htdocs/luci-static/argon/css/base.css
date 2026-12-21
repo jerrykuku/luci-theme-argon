@@ -23,9 +23,7 @@
 :root {
   color-scheme: light;
   --light-primary: #5e72e4;
-  --light-accent-fill: #596cd9;
   --dark-primary: #5a6cc5;
-  --dark-accent-fill: var(--dark-primary);
   --dark-link-color: #b0c1ff;
   --dark-focus-ring: #d3ddff;
   --dark-control-focus: #7a91ff;
@@ -42,7 +40,7 @@
   --blur-radius: var(--blur-radius-light);
   --blur-opacity: var(--blur-opacity-light);
   --primary: var(--light-primary);
-  --accent-fill: var(--light-accent-fill);
+  --accent-fill: var(--primary);
   --success: #2dce89;
   --info: #11cdef;
   --warning: #fb6340;
@@ -219,7 +217,6 @@
 :root[data-argon-mode="dark"] {
   color-scheme: dark;
   --primary: var(--dark-primary);
-  --accent-fill: var(--dark-accent-fill);
   --warning: #f6c177;
   --danger: #ffa9ae;
   --error-text: var(--danger);
@@ -361,7 +358,6 @@
   :root:not([data-argon-mode="light"]):not([data-argon-mode="dark"]) {
     color-scheme: dark;
     --primary: var(--dark-primary);
-    --accent-fill: var(--dark-accent-fill);
     --warning: #f6c177;
     --danger: #ffa9ae;
     --error-text: var(--danger);
