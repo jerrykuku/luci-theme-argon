@@ -55,6 +55,15 @@
   border-radius: var(--radius-small);
 }
 
+// LuCI keeps its generated zone backgrounds light in both appearances.
+.ifacebox-head[style*="--zone-color-rgb"] {
+  color: var(--zone-custom-label-color);
+
+  > strong {
+    color: inherit;
+  }
+}
+
 // LuCI supplies zone colors inline. Map its standard zones in both badge
 // and interface-card markup, including older literal background colors.
 .zonebadge,

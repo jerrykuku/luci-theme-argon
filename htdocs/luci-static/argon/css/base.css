@@ -183,6 +183,7 @@
   --zone-negative-rgb: 240, 144, 144;
   --zone-neutral-rgb: 238, 238, 238;
   --zone-label-color: #333;
+  --zone-custom-label-color: #32325d;
   --plugin-text-muted: #8898aa;
   --plugin-neutral: #8898aa;
   --plugin-scrollbar: #f6f9fc;

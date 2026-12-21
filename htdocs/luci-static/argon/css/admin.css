@@ -2853,6 +2853,12 @@ code {
   padding: 0.2rem 0.5rem;
   border-radius: var(--radius-small);
 }
+.ifacebox-head[style*="--zone-color-rgb"] {
+  color: var(--zone-custom-label-color);
+}
+.ifacebox-head[style*="--zone-color-rgb"] > strong {
+  color: inherit;
+}
 .zonebadge[style*="--zone-color-rgb"][style*="144, 240, 144"],
 .ifacebox-head[style*="--zone-color-rgb"][style*="144, 240, 144"] {
   --zone-color-rgb: var(--zone-positive-rgb) !important;
