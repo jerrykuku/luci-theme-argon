@@ -36,6 +36,7 @@
 
 	const default_primary = '#5e72e4';
 	let mode = 'normal';
+	let radius_scale = '1';
 	let primary = default_primary;
 	let dark_primary = '#483d8b';
 	let blur_radius = '10';
@@ -56,6 +57,9 @@
 		let configured_mode = cfg.get_first('argon', 'global', 'mode');
 		if (configured_mode == 'normal' || configured_mode == 'dark' || configured_mode == 'light')
 			mode = configured_mode;
+		const scale = cfg.get_first('argon', 'global', 'radius_scale');
+		if (index(['0', '0.5', '1', '1.5', '2'], scale) >= 0)
+			radius_scale = scale;
 	}
 	const dark_modes = appearance_modes(dark_settings);
 	const palette = dark_palette(dark_modes.color == 'custom' ? dark_primary : primary, dark_modes.color == 'custom');
@@ -97,6 +101,7 @@
 	{% endfor %}
 	<style title="text/css">
 		:root {
+			--radius-scale: {{ radius_scale }};
 			--light-primary: {{ primary }};
 			--dark-primary: {{ dark_primary }};
 			--dark-link-color: {{ palette.link }};

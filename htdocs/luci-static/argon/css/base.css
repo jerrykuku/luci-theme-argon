@@ -505,13 +505,14 @@
   --action-gap: 0.75rem;
 }
 :root {
-  --radius-small: 0.25rem;
-  --radius-control: 0.375rem;
-  --radius-menu: 0.5rem;
-  --radius-panel: 0.5rem;
-  --radius-card: 0.75rem;
-  --radius-dialog: 1rem;
-  --radius-pill: 999px;
+  --radius-scale: 1;
+  --radius-small: calc(0.25rem * var(--radius-scale));
+  --radius-control: calc(0.375rem * var(--radius-scale));
+  --radius-menu: calc(0.5rem * var(--radius-scale));
+  --radius-panel: calc(0.5rem * var(--radius-scale));
+  --radius-card: calc(0.75rem * var(--radius-scale));
+  --radius-dialog: calc(1rem * var(--radius-scale));
+  --radius-pill: calc(999px * var(--radius-scale));
   --radius-circle: 50%;
 }
 .visually-hidden {

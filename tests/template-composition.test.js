@@ -74,6 +74,20 @@ test('signed-in pages reserve sidebar space before the navigation script loads',
 	} finally { renderer.close(); }
 });
 
+test('login and admin pages apply only supported radius scales before first paint', () => {
+	const renderer = createRenderer(templates);
+	try {
+		for (const entry of ['application', 'sysauth']) {
+			const valid = ['0', '0.5', '1', '1.5', '2'];
+			for (const value of [...valid, undefined, '-1', '3', '0; color:red', ['0']]) {
+				const { html } = renderer.render(entry, { settings: { radius_scale: value } });
+				const head = html.split('</head>')[0];
+				assert.equal(head.match(/--radius-scale: (.+);/)[1], valid.includes(value) ? value : '1');
+			}
+		}
+	} finally { renderer.close(); }
+});
+
 test('application and login use the selected primary color with white text', () => {
 	const renderer = createRenderer(templates);
 	try {

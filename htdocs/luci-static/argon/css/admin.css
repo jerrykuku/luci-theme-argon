@@ -1160,7 +1160,7 @@ header .header-actions {
   height: 1.75rem;
   padding: 0;
   border: 1px solid transparent;
-  border-radius: var(--radius-circle);
+  border-radius: calc(50% * var(--radius-scale));
   background: var(--surface-raised);
   color: var(--text-strong);
   cursor: pointer;
@@ -1207,7 +1207,7 @@ header .header-actions {
   max-height: calc(100dvh - 5rem);
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: calc(var(--radius-card) - var(--radius-small) - 1px);
+  padding: calc(var(--control-gap) - 1px);
   margin: 0;
   color: var(--dropdown-text);
   background: var(--surface-panel);
@@ -2199,7 +2199,7 @@ body:not(.Interfaces) .cbi-rowstyle-2:first-child {
   overscroll-behavior: contain;
   margin: 0.25rem 0;
   left: 0;
-  padding: calc(var(--radius-panel) - var(--radius-small) - 1px);
+  padding: calc(0.25rem - 1px);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-panel);
   background: var(--surface-panel);
