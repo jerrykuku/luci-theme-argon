@@ -100,6 +100,21 @@ test('application and login pair white accents with readable fills across defaul
 	} finally { renderer.close(); }
 });
 
+test('light login hostnames use regular text in the theme color and dark mode keeps the brand face', () => {
+	const css = fs.readFileSync(path.join(__dirname, '../htdocs/luci-static/argon/css/base.css'), 'utf8');
+	const light = css.match(/:root\s*\{[^}]*\}/)[0];
+	assert.match(light, /--login-brand-color: var\(--primary\);/);
+	assert.match(light, /--login-brand-font: var\(--font-family-sans-serif\);/);
+	assert.match(css, /\.login-page \.login-form \.brand \{[^}]*color: var\(--login-brand-color\);/);
+	assert.match(css, /\.brand \.brand-text \{[^}]*font-family: var\(--login-brand-font\);[^}]*font-weight: normal;/);
+	const dark = css.match(/:root[^{}]*dark[^{}]*\{[^}]*\}/g);
+	assert.equal(dark.length, 2, 'explicit and system dark modes');
+	for (const rule of dark) {
+		assert.match(rule, /--login-brand-color: var\(--overlay-text\);/);
+		assert.match(rule, /--login-brand-font: var\(--font-family-brand\);/);
+	}
+});
+
 test('stylesheet URLs track source rebuilds and preserved timestamps on application and login pages', () => {
 	const renderer = createRenderer(templates);
 	try {

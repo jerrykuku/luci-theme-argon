@@ -143,6 +143,8 @@
   --wallpaper-input-rgb: 255, 255, 255;
   --wallpaper-alpha-floor: 0.8;
   --login-text: #101828;
+  --login-brand-color: var(--primary);
+  --login-brand-font: var(--font-family-sans-serif);
   --login-input-border: #fff;
   --positive-bg: var(--primary-button-bg);
   --danger-bg: var(--danger);
@@ -301,6 +303,8 @@
   --wallpaper-input-rgb: 30, 30, 30;
   --wallpaper-alpha-floor: 0.75;
   --login-text: #adb5bd;
+  --login-brand-color: var(--overlay-text);
+  --login-brand-font: var(--font-family-brand);
   --login-input-border: #adb5bd;
   --danger-bg: #c73850;
   --success-bg: #028453;
@@ -441,6 +445,8 @@
     --wallpaper-input-rgb: 30, 30, 30;
     --wallpaper-alpha-floor: 0.75;
     --login-text: #adb5bd;
+    --login-brand-color: var(--overlay-text);
+    --login-brand-font: var(--font-family-brand);
     --login-input-border: #adb5bd;
     --danger-bg: #c73850;
     --success-bg: #028453;
@@ -1287,7 +1293,7 @@ body.argon-wallpaper #maincontent {
   gap: var(--login-logo-gap);
   width: 100%;
   padding: 3.125rem var(--login-inset) 0;
-  color: var(--overlay-text);
+  color: var(--login-brand-color);
   text-decoration: none;
 }
 .login-page .login-form .brand .icon {
@@ -1299,7 +1305,7 @@ body.argon-wallpaper #maincontent {
 .login-page .login-form .brand .brand-text {
   min-width: 0;
   overflow-wrap: anywhere;
-  font-family: var(--font-family-brand);
+  font-family: var(--login-brand-font);
   font-size: 1.25rem;
   font-weight: normal;
 }
