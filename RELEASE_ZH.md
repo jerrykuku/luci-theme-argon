@@ -1,5 +1,17 @@
 # Master 分支的更新日志
 
+## v3.2.3 [ 2026.12.22 ]
+
+- 在 **系统 → Argon 主题设置** 中新增五档界面圆角，可从直角调至默认圆角的两倍，并实时预览效果（[#758](https://github.com/jerrykuku/luci-theme-argon/issues/758)）。
+- 修复部分手机浏览器在系统暗色、Argon 亮色时自动压暗登录页和后台的问题（[#760](https://github.com/jerrykuku/luci-theme-argon/issues/760)）。
+- 修复部分固件的 BusyBox `flock` 不支持等待参数，导致无法检查更新的问题（[#759](https://github.com/jerrykuku/luci-theme-argon/issues/759)）。
+- 修复 Safari 中实时连接列表刷新时跳回顶部的问题（[#757](https://github.com/jerrykuku/luci-theme-argon/issues/757)）。
+- 侧栏会根据可用宽度调整长主机名的字号。修复主机名中连字符不显示的问题，亮色登录页改用常规字重和主题色显示主机名（[#574](https://github.com/jerrykuku/luci-theme-argon/issues/574)、[#754](https://github.com/jerrykuku/luci-theme-argon/issues/754)、[#756](https://github.com/jerrykuku/luci-theme-argon/issues/756)）。
+- 为禁用的表单字段加上虚线边框和独立底色，用斜体区分提示文字和已填入的值（[#755](https://github.com/jerrykuku/luci-theme-argon/issues/755)）。
+- 改善暗色模式下网络接口和防火墙自定义区域标签的可读性（[#205](https://github.com/jerrykuku/luci-theme-argon/issues/205)、[#554](https://github.com/jerrykuku/luci-theme-argon/issues/554)）。
+- 按钮和选中项保留设定的主题色，文字保持白色。若文字不够清晰，请选择较深的主题色（[#753](https://github.com/jerrykuku/luci-theme-argon/issues/753)）。
+- 在提供软件包更新时间的 LuCI 版本中，升级软件包后浏览器会重新加载脚本和翻译，避免沿用旧缓存（[#648](https://github.com/jerrykuku/luci-theme-argon/issues/648)）。
+
 ## v3.2.2 [ 2026.12.14 ]
 
 - GitHub Release: https://github.com/jerrykuku/luci-theme-argon/releases/tag/v3.2.2

@@ -1,5 +1,17 @@
 # Update log for master branch
 
+## v3.2.3 [ 2026.12.22 ]
+
+- Preview five corner radius settings in **System → Argon Config**, from square corners to twice the default radius ([#758](https://github.com/jerrykuku/luci-theme-argon/issues/758)).
+- Prevent mobile browsers from darkening the login page and admin interface when the system uses dark mode and Argon uses light mode ([#760](https://github.com/jerrykuku/luci-theme-argon/issues/760)).
+- Restore update checks on firmware that ships BusyBox `flock` without the wait option ([#759](https://github.com/jerrykuku/luci-theme-argon/issues/759)).
+- Keep the scroll position in Safari when the real-time connections table refreshes ([#757](https://github.com/jerrykuku/luci-theme-argon/issues/757)).
+- Fit long hostnames to the sidebar and restore missing hyphens. The light login page now shows the hostname in regular weight and the theme color ([#574](https://github.com/jerrykuku/luci-theme-argon/issues/574), [#754](https://github.com/jerrykuku/luci-theme-argon/issues/754), [#756](https://github.com/jerrykuku/luci-theme-argon/issues/756)).
+- Give disabled fields a dashed border and a distinct background. Italic placeholders make hints easier to distinguish from entered values ([#755](https://github.com/jerrykuku/luci-theme-argon/issues/755)).
+- Improve the contrast of custom zone labels on the network interfaces and firewall pages in dark mode ([#205](https://github.com/jerrykuku/luci-theme-argon/issues/205), [#554](https://github.com/jerrykuku/luci-theme-argon/issues/554)).
+- Keep the selected accent color behind white text on buttons and selected items. Choose a darker accent if the text is hard to read ([#753](https://github.com/jerrykuku/luci-theme-argon/issues/753)).
+- Refresh cached scripts and translations after package upgrades on LuCI versions that expose the package update time ([#648](https://github.com/jerrykuku/luci-theme-argon/issues/648)).
+
 ## v3.2.2 [ 2026.12.14 ]
 
 ### 更新内容
