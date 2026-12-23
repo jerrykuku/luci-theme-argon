@@ -312,6 +312,17 @@ jobs:
             exit 1
           fi
 
+      - name: Verify APK keeps the downloader on fresh installs and upgrades
+        if: matrix.package_format == 'apk'
+        run: |
+          sdk/staging_dir/host/bin/apk adbdump --format json artifacts/apk/luci-theme-argon-*.apk |
+            python3 -c '
+          import json, sys
+          missing = {"uclient-fetch", "wget-ssl"}.difference(json.load(sys.stdin)["info"]["depends"])
+          if missing:
+              sys.exit("::error::Missing APK dependencies (#761): " + ", ".join(sorted(missing)))
+          '
+
       - name: Verify translation package versions
         env:
           PACKAGE_FORMAT: ${{ matrix.package_format }}
