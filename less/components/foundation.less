@@ -18,6 +18,12 @@ input,
   transition: box-shadow .15s ease;
 }
 
+// Buttons are centred on their line; keep the fields beside them level.
+@line-controls: ~':where(select, .cbi-dropdown, input:not([type="checkbox"], [type="radio"]))';
+@{line-controls} {
+  vertical-align: middle;
+}
+
 select {
   background-color: var(--select-bg);
   padding-inline-end: 2.5rem;

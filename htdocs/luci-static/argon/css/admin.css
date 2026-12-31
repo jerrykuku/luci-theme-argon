@@ -3101,6 +3101,13 @@ input[name="nslookup"] {
   font-size: 1.4rem;
   font-weight: bold;
 }
+.controls > .nowrap {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  margin-block: 0.25rem;
+  gap: 0.5rem;
+}
 .controls > * > label {
   margin-bottom: 0.2rem;
 }
