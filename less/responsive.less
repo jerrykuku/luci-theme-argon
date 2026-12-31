@@ -602,6 +602,21 @@
     }
 }
 
+// Editable lists as cards: values under their labels, and the name only once
+@media screen and (max-width: 1152px) {
+  .cbi-section-table-row > .td[data-title] {
+    text-align: start !important;
+  }
+  .cbi-section-table-row > .td[data-title] .cbi-checkbox {
+    display: flex;
+    justify-content: flex-start;
+    margin-inline: 0;
+  }
+  .cbi-section-table-row[data-title] > .td.cbi-section-table-titles {
+    display: none;
+  }
+}
+
 // 8. Desktop Scrollbar Styling (600px and above)
 // ==========================================================================
 
