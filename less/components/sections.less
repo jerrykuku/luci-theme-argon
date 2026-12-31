@@ -80,6 +80,19 @@ form > .cbi-map + .cbi-page-actions {
   display: none !important;
 }
 
+// Fields directly under a heading have no tab container or description to set
+// them off from the heading and from the end of the card. A section that holds
+// or sits in another section keeps the spacing of its page or tab.
+.cbi-section:where(:not(.cbi-section .cbi-section):not(:has(.cbi-section))) {
+  > .cbi-section-node:not(.cbi-section-node-tabbed):where(:has(> .cbi-value)) {
+    padding-block: var(--field-gap);
+  }
+
+  > .cbi-section-descr:not(:empty) ~ .cbi-section-node:not(.cbi-section-node-tabbed):where(:has(> .cbi-value)) {
+    padding-block-start: 0;
+  }
+}
+
 // Older Lua CBI forms omit the body inset supplied by modern tab containers.
 // Page adapters opt in so headings, descriptions and fields share one rhythm.
 .legacy-cbi-section-spacing() {

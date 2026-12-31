@@ -805,6 +805,12 @@ form > .cbi-map + .cbi-page-actions {
 .cbi-section-descr:empty {
   display: none !important;
 }
+.cbi-section:where(:not(.cbi-section .cbi-section):not(:has(.cbi-section))) > .cbi-section-node:not(.cbi-section-node-tabbed):where(:has(> .cbi-value)) {
+  padding-block: var(--field-gap);
+}
+.cbi-section:where(:not(.cbi-section .cbi-section):not(:has(.cbi-section))) > .cbi-section-descr:not(:empty) ~ .cbi-section-node:not(.cbi-section-node-tabbed):where(:has(> .cbi-value)) {
+  padding-block-start: 0;
+}
 .cbi-map-descr + fieldset {
   margin-top: 0;
 }
