@@ -1098,6 +1098,9 @@ input,
   box-shadow: none;
   transition: box-shadow 0.15s ease;
 }
+:where(select, .cbi-dropdown, input:not([type="checkbox"], [type="radio"])) {
+  vertical-align: middle;
+}
 select {
   background-color: var(--select-bg);
   padding-inline-end: 2.5rem;
